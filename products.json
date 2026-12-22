@@ -1,0 +1,504 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "name": "DIRIS product catalogue",
+  "url": "https://diris.lv/catalog/",
+  "manufacturer": {
+    "@type": "Organization",
+    "name": "SIA DIRIS",
+    "brand": "DIRIS",
+    "url": "https://diris.lv/",
+    "email": "dirissia@inbox.lv",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Riga",
+      "addressCountry": "LV"
+    }
+  },
+  "numberOfItems": 21,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "item": {
+        "@type": "Product",
+        "name": "DIRIS Bath salt Eucalyptus, 500 г",
+        "url": "https://diris.lv/products/bath-salt-eucalyptus/",
+        "image": "https://diris.lv/assets/products/bath-salt-eucalyptus.webp",
+        "category": "Bath salt",
+        "size": "500 г",
+        "description": {
+          "en": "Sea bath salt with a fresh eucalyptus fragrance.",
+          "lv": "Jūras vannas sāls ar svaigu eikalipta aromātu.",
+          "ru": "Морская соль для ванны со свежим, узнаваемым ароматом эвкалипта."
+        },
+        "ingredients": "Sea salt, Eucalyptus Globulus Leaf Oil, Limonene, CI 19140, CI 42090.",
+        "brand": {
+          "@type": "Brand",
+          "name": "DIRIS"
+        },
+        "countryOfOrigin": "Latvia"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "item": {
+        "@type": "Product",
+        "name": "DIRIS Bath salt Grapefruit, 500 г",
+        "url": "https://diris.lv/products/bath-salt-grapefruit/",
+        "image": "https://diris.lv/assets/products/bath-salt-grapefruit.webp",
+        "category": "Bath salt",
+        "size": "500 г",
+        "description": {
+          "en": "Sea bath salt with a bright grapefruit citrus fragrance.",
+          "lv": "Jūras vannas sāls ar spilgtu greipfrūta citrusu aromātu.",
+          "ru": "Морская соль для ванны с ярким цитрусовым ароматом грейпфрута."
+        },
+        "ingredients": "Sea salt, Parfum, CITRUS AURANTIUM PEEL OIL, LIMONENE, TERPINEOL, LINALOOL, PINENE, CITRAL, HEXAMETHYLINDANOPYRAN (GALAXOLIDE), CAMPHOR, CI 19140, CI 16255.",
+        "brand": {
+          "@type": "Brand",
+          "name": "DIRIS"
+        },
+        "countryOfOrigin": "Latvia"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "item": {
+        "@type": "Product",
+        "name": "DIRIS Bath salt Lavender, 500 г",
+        "url": "https://diris.lv/products/bath-salt-lavender/",
+        "image": "https://diris.lv/assets/products/bath-salt-lavender.webp",
+        "category": "Bath salt",
+        "size": "500 г",
+        "description": {
+          "en": "Sea bath salt with a soft lavender fragrance.",
+          "lv": "Jūras vannas sāls ar maigu lavandas aromātu.",
+          "ru": "Морская соль для ванны с мягким цветочным ароматом лаванды."
+        },
+        "ingredients": "Sea salt, Lavandula Angustifolia Oil, Linalool, Limonene, Geraniol, CI 19140, CI 42051, CI 14720, CI 42090.",
+        "brand": {
+          "@type": "Brand",
+          "name": "DIRIS"
+        },
+        "countryOfOrigin": "Latvia"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "item": {
+        "@type": "Product",
+        "name": "DIRIS Bath salt Pine, 500 г",
+        "url": "https://diris.lv/products/bath-salt-pine/",
+        "image": "https://diris.lv/assets/products/bath-salt-pine.webp",
+        "category": "Bath salt",
+        "size": "500 г",
+        "description": {
+          "en": "Sea bath salt with a fresh pine fragrance.",
+          "lv": "Jūras vannas sāls ar svaigu priežu aromātu.",
+          "ru": "Морская соль для ванны со свежим хвойным ароматом сосны."
+        },
+        "ingredients": "Sea salt, Pinus Sylvestris Leaf Oil, Limonene, CI 19140, CI 42090.",
+        "brand": {
+          "@type": "Brand",
+          "name": "DIRIS"
+        },
+        "countryOfOrigin": "Latvia"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "item": {
+        "@type": "Product",
+        "name": "DIRIS Bath salt Strawberry, 500 г",
+        "url": "https://diris.lv/products/bath-salt-strawberry/",
+        "image": "https://diris.lv/assets/products/bath-salt-strawberry.webp",
+        "category": "Bath salt",
+        "size": "500 г",
+        "description": {
+          "en": "Sea bath salt with a sweet strawberry fragrance.",
+          "lv": "Jūras vannas sāls ar saldu zemeņu aromātu.",
+          "ru": "Морская соль для ванны со сладким ягодным ароматом клубники."
+        },
+        "ingredients": "Sea salt, Parfum, BENZYL ALCOHOL, BENZALDEHYDE, METHYL SALICYLATE, CI 16255.",
+        "brand": {
+          "@type": "Brand",
+          "name": "DIRIS"
+        },
+        "countryOfOrigin": "Latvia"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "item": {
+        "@type": "Product",
+        "name": "DIRIS Foaming bath salt Lavender Dream, 500 г",
+        "url": "https://diris.lv/products/foaming-bath-salt-lavender-dream/",
+        "image": "https://diris.lv/assets/products/foaming-bath-salt-lavender-dream.webp",
+        "category": "Foaming bath salt",
+        "size": "500 г",
+        "description": {
+          "en": "Foaming bath salt with lavender and vanilla fragrance. Creates abundant soft foam under running water.",
+          "lv": "Putojošā vannas sāls ar lavandas un vaniļas aromātu. Zem tekoša ūdens veido bagātīgas, maigas putas.",
+          "ru": "Пенная соль с сочетанием лаванды и ванили. Под струёй воды образует обильную мягкую пену."
+        },
+        "ingredients": "Sea Salt, Sodium Bicarbonate, Disodium Lauryl Sulfosuccinate, Cocamidopropyl Betaine, Glycerin, Parfum, Lavandula Angustifolia Oil, Benzyl Benzoate, Linalool, Limonene, Geraniol, CI 19140, CI 42051, CI 14720, CI 42090.",
+        "brand": {
+          "@type": "Brand",
+          "name": "DIRIS"
+        },
+        "countryOfOrigin": "Latvia"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "item": {
+        "@type": "Product",
+        "name": "DIRIS Foaming bath salt Strawberry Mimosa, 500 г",
+        "url": "https://diris.lv/products/foaming-bath-salt-strawberry-mimosa/",
+        "image": "https://diris.lv/assets/products/foaming-bath-salt-strawberry-mimosa.webp",
+        "category": "Foaming bath salt",
+        "size": "500 г",
+        "description": {
+          "en": "Foaming bath salt with strawberry and orange fragrance. Creates abundant soft foam under running water.",
+          "lv": "Putojošā vannas sāls ar zemeņu un apelsīna aromātu. Zem tekoša ūdens veido bagātīgas, maigas putas.",
+          "ru": "Пенная соль с сочетанием клубники и апельсина. Образует пену под струёй воды."
+        },
+        "ingredients": "Sea Salt, Sodium Bicarbonate, Disodium Lauryl Sulfosuccinate, Cocamidopropyl Betaine, Glycerin, Parfum, Hexyl Cinnamal, Hexamethylindanopyran, Acetyl Cedrene, Citrus Aurantium Peel Oil, Linalool, Linalyl Acetate, Tetramethyl Acetyloctahydronaphthalenes, Citronellol, Citral, Rose Ketones, Eugenol, CI 19140, CI 16255.",
+        "brand": {
+          "@type": "Brand",
+          "name": "DIRIS"
+        },
+        "countryOfOrigin": "Latvia"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "item": {
+        "@type": "Product",
+        "name": "DIRIS Bath bomb Cosmopolitan, 130 г",
+        "url": "https://diris.lv/products/bath-bomb-cosmopolitan/",
+        "image": "https://diris.lv/assets/products/bath-bomb-cosmopolitan.webp",
+        "category": "Bath bomb",
+        "size": "130 г",
+        "description": {
+          "en": "Bath bomb with a bright fruity-citrus fragrance.",
+          "lv": "Vannas bumba ar spilgtu augļu un citrusu aromātu.",
+          "ru": "Бомбочка для ванны с ярким фруктово-цитрусовым ароматом Cosmopolitan."
+        },
+        "ingredients": "Sodium Bicarbonate, Citric Acid, Aqua, Vitis Vinifera (Grape) Seed Oil, Milk Powder, Parfum, Citrus Aurantium Peel Oil, Benzyl Benzoate, Benzyl Salicylate, Citronellol, CI 17200, CI 14720, CI 15985, Sodium Sulfate.",
+        "brand": {
+          "@type": "Brand",
+          "name": "DIRIS"
+        },
+        "countryOfOrigin": "Latvia"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 9,
+      "item": {
+        "@type": "Product",
+        "name": "DIRIS Bath bomb Strawberry, 130 г",
+        "url": "https://diris.lv/products/bath-bomb-strawberry/",
+        "image": "https://diris.lv/assets/products/bath-bomb-strawberry.webp",
+        "category": "Bath bomb",
+        "size": "130 г",
+        "description": {
+          "en": "Bath bomb with a sweet ripe-strawberry fragrance.",
+          "lv": "Vannas bumba ar saldu nogatavojušos zemeņu aromātu.",
+          "ru": "Бомбочка для ванны со сладким ароматом спелой клубники."
+        },
+        "ingredients": "Sodium Bicarbonate, Citric Acid, Aqua, Vitis Vinifera (Grape) Seed Oil, Milk Powder, Papaver Somniferum (Poppy) Seed, Parfum, Hexyl Cinnamal, Hexamethylindanopyran (Galaxolide), Acetyl Cedrene, Citrus Aurantium Peel Oil, Linalool, Linalyl Acetate, Citronellol, Rose Ketones, CI 14720, CI 16255, Sodium Sulfate.",
+        "brand": {
+          "@type": "Brand",
+          "name": "DIRIS"
+        },
+        "countryOfOrigin": "Latvia"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 10,
+      "item": {
+        "@type": "Product",
+        "name": "DIRIS Bath bomb Grapefruit, 130 г",
+        "url": "https://diris.lv/products/bath-bomb-grapefruit/",
+        "image": "https://diris.lv/assets/products/bath-bomb-grapefruit.webp",
+        "category": "Bath bomb",
+        "size": "130 г",
+        "description": {
+          "en": "Bath bomb with a fresh grapefruit citrus fragrance.",
+          "lv": "Vannas bumba ar svaigu greipfrūta citrusu aromātu.",
+          "ru": "Бомбочка для ванны со свежим цитрусовым ароматом грейпфрута."
+        },
+        "ingredients": "Sodium Bicarbonate, Citric Acid, Aqua, Vitis Vinifera (Grape) Seed Oil, Milk Powder, Parfum, Citrus Aurantium Peel Oil, Limonene, Terpineol, Linalool, Pinene, Citral, Hexamethylindanopyran (Galaxolide), Camphor, CI 15985, CI 16255, Sodium Sulfate.",
+        "brand": {
+          "@type": "Brand",
+          "name": "DIRIS"
+        },
+        "countryOfOrigin": "Latvia"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 11,
+      "item": {
+        "@type": "Product",
+        "name": "DIRIS Bath bomb Watermelon, 130 г",
+        "url": "https://diris.lv/products/bath-bomb-watermelon/",
+        "image": "https://diris.lv/assets/products/bath-bomb-watermelon.webp",
+        "category": "Bath bomb",
+        "size": "130 г",
+        "description": {
+          "en": "Bath bomb with a fresh sweet watermelon fragrance.",
+          "lv": "Vannas bumba ar svaigu un saldu arbūza aromātu.",
+          "ru": "Бомбочка для ванны со свежим сладким ароматом сочного арбуза."
+        },
+        "ingredients": null,
+        "brand": {
+          "@type": "Brand",
+          "name": "DIRIS"
+        },
+        "countryOfOrigin": "Latvia"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 12,
+      "item": {
+        "@type": "Product",
+        "name": "DIRIS Bath bomb Eucalyptus & Peppermint, 130 г",
+        "url": "https://diris.lv/products/bath-bomb-eucalyptus-and-peppermint/",
+        "image": "https://diris.lv/assets/products/bath-bomb-eucalyptus-and-peppermint.webp",
+        "category": "Bath bomb",
+        "size": "130 г",
+        "description": {
+          "en": "Bath bomb with a cool eucalyptus and peppermint fragrance.",
+          "lv": "Vannas bumba ar vēsu eikalipta un piparmētras aromātu.",
+          "ru": "Бомбочка для ванны со свежим прохладным ароматом эвкалипта и перечной мяты."
+        },
+        "ingredients": null,
+        "brand": {
+          "@type": "Brand",
+          "name": "DIRIS"
+        },
+        "countryOfOrigin": "Latvia"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 13,
+      "item": {
+        "@type": "Product",
+        "name": "DIRIS Bath bomb Lavender Dream, 130 г",
+        "url": "https://diris.lv/products/bath-bomb-lavender-dream/",
+        "image": "https://diris.lv/assets/products/bath-bomb-lavender-dream.webp",
+        "category": "Bath bomb",
+        "size": "130 г",
+        "description": {
+          "en": "Bath bomb with a soft lavender fragrance.",
+          "lv": "Vannas bumba ar maigu lavandas aromātu.",
+          "ru": "Бомбочка для ванны с мягким успокаивающим ароматом лаванды."
+        },
+        "ingredients": null,
+        "brand": {
+          "@type": "Brand",
+          "name": "DIRIS"
+        },
+        "countryOfOrigin": "Latvia"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 14,
+      "item": {
+        "@type": "Product",
+        "name": "DIRIS Bath bomb Strawberry Lemonade, 130 г",
+        "url": "https://diris.lv/products/bath-bomb-strawberry-lemonade/",
+        "image": "https://diris.lv/assets/products/bath-bomb-strawberry-lemonade.webp",
+        "category": "Bath bomb",
+        "size": "130 г",
+        "description": {
+          "en": "Bath bomb with strawberry and fresh lemon fragrance.",
+          "lv": "Vannas bumba ar zemeņu un svaiga citrona aromātu.",
+          "ru": "Бомбочка для ванны с ярким сочетанием сладкой клубники и свежего лимона."
+        },
+        "ingredients": null,
+        "brand": {
+          "@type": "Brand",
+          "name": "DIRIS"
+        },
+        "countryOfOrigin": "Latvia"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 15,
+      "item": {
+        "@type": "Product",
+        "name": "DIRIS Bath bomb Pina Colada, 130 г",
+        "url": "https://diris.lv/products/bath-bomb-pina-colada/",
+        "image": "https://diris.lv/assets/products/bath-bomb-pina-colada.webp",
+        "category": "Bath bomb",
+        "size": "130 г",
+        "description": {
+          "en": "Bath bomb with pineapple and coconut fragrance.",
+          "lv": "Vannas bumba ar ananāsu un kokosriekstu aromātu.",
+          "ru": "Бомбочка для ванны с тропическим сочетанием ананаса и кокоса."
+        },
+        "ingredients": null,
+        "brand": {
+          "@type": "Brand",
+          "name": "DIRIS"
+        },
+        "countryOfOrigin": "Latvia"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 16,
+      "item": {
+        "@type": "Product",
+        "name": "DIRIS SPA bath cocktail Pina Colada, 530 г",
+        "url": "https://diris.lv/products/spa-cocktail-pina-colada/",
+        "image": "https://diris.lv/assets/products/spa-cocktail-pina-colada.webp",
+        "category": "SPA bath cocktail",
+        "size": "530 г",
+        "description": {
+          "en": "Sea bath salt and a 130 g bath bomb with pineapple and coconut fragrance.",
+          "lv": "Jūras vannas sāls un 130 g vannas bumba ar ananāsu un kokosriekstu aromātu.",
+          "ru": "Морская соль и две ароматные полусферы с сочетанием ананаса и кокоса."
+        },
+        "ingredients": "Соль (400 г): Maris Sal, Parfum, Limonene, Citrus Aurantium Peel Oil, CI 19140, Sodium Sulfate. Бомбочка (130 г): Sodium Bicarbonate, Citric Acid, Lac Powder, Elaeis Guineensis Oil, Glucose, Pentasodium Triphosphate, Silica, Vitis Vinifera Seed Oil, Parfum, Hexyl Cinnamal.",
+        "brand": {
+          "@type": "Brand",
+          "name": "DIRIS"
+        },
+        "countryOfOrigin": "Latvia"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 17,
+      "item": {
+        "@type": "Product",
+        "name": "DIRIS SPA bath cocktail Strawberry Mimosa, 530 г",
+        "url": "https://diris.lv/products/spa-cocktail-strawberry-mimosa/",
+        "image": "https://diris.lv/assets/products/spa-cocktail-strawberry-mimosa.webp",
+        "category": "SPA bath cocktail",
+        "size": "530 г",
+        "description": {
+          "en": "Sea bath salt and a 130 g bath bomb with strawberry and orange fragrance.",
+          "lv": "Jūras vannas sāls un 130 g vannas bumba ar zemeņu un apelsīna aromātu.",
+          "ru": "Морская соль и две ароматные полусферы с сочетанием клубники и апельсина."
+        },
+        "ingredients": "Соль (400 г): Maris Sal, Parfum, CI 16255, Sodium Sulfate. Бомбочка (130 г): Sodium Bicarbonate, Citric Acid, Lac Powder, Elaeis Guineensis Oil, Glucose, Pentasodium Triphosphate, Silica, Vitis Vinifera Seed Oil, Parfum, Benzyl Salicylate, Citronellol, Linalool, Citrus Aurantium Peel Oil, CI 15985, Sodium Sulfate.",
+        "brand": {
+          "@type": "Brand",
+          "name": "DIRIS"
+        },
+        "countryOfOrigin": "Latvia"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 18,
+      "item": {
+        "@type": "Product",
+        "name": "DIRIS SPA bath cocktail Mojito, 530 г",
+        "url": "https://diris.lv/products/spa-cocktail-mojito/",
+        "image": "https://diris.lv/assets/products/spa-cocktail-mojito.webp",
+        "category": "SPA bath cocktail",
+        "size": "530 г",
+        "description": {
+          "en": "Sea bath salt and a 130 g bath bomb with mint and lime fragrance.",
+          "lv": "Jūras vannas sāls un 130 g vannas bumba ar piparmētras un laima aromātu.",
+          "ru": "Морская соль и две ароматные полусферы с сочетанием мяты и лайма."
+        },
+        "ingredients": "Соль (400 г): Maris Sal, Mentha Piperita Oil, CI 19140, CI 42051, Sodium Sulfate. Бомбочка (130 г): Sodium Bicarbonate, Citric Acid, Lac Powder, Elaeis Guineensis Oil, Glucose, Pentasodium Triphosphate, Silica, Vitis Vinifera Seed Oil, Parfum, Citral, CI 19140, CI 42051, Sodium Sulfate.",
+        "brand": {
+          "@type": "Brand",
+          "name": "DIRIS"
+        },
+        "countryOfOrigin": "Latvia"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 19,
+      "item": {
+        "@type": "Product",
+        "name": "DIRIS SPA bath cocktail Cosmopolitan, 530 г",
+        "url": "https://diris.lv/products/spa-cocktail-cosmopolitan/",
+        "image": "https://diris.lv/assets/products/spa-cocktail-cosmopolitan.webp",
+        "category": "SPA bath cocktail",
+        "size": "530 г",
+        "description": {
+          "en": "Sea bath salt and a 130 g bath bomb with cranberry and orange fragrance.",
+          "lv": "Jūras vannas sāls un 130 g vannas bumba ar dzērveņu un apelsīna aromātu.",
+          "ru": "Морская соль и две ароматные полусферы с сочетанием клюквы и апельсина."
+        },
+        "ingredients": "Соль (400 г): Maris Sal, Parfum, Benzyl Benzoate, CI 16255, CI 14720, Sodium Sulfate. Бомбочка (130 г): Sodium Bicarbonate, Citric Acid, Lac Powder, Elaeis Guineensis Oil, Glucose, Pentasodium Triphosphate, Silica, Vitis Vinifera Seed Oil, Parfum, Benzyl Salicylate, Citronellol, Linalool, Citrus Aurantium Peel Oil, CI 15985, Sodium Sulfate.",
+        "brand": {
+          "@type": "Brand",
+          "name": "DIRIS"
+        },
+        "countryOfOrigin": "Latvia"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 20,
+      "item": {
+        "@type": "Product",
+        "name": "DIRIS SPA bath cocktail Sangria, 530 г",
+        "url": "https://diris.lv/products/spa-cocktail-sangria/",
+        "image": "https://diris.lv/assets/products/spa-cocktail-sangria.webp",
+        "category": "SPA bath cocktail",
+        "size": "530 г",
+        "description": {
+          "en": "Sea bath salt and a 130 g bath bomb with blackcurrant and orange fragrance.",
+          "lv": "Jūras vannas sāls un 130 g vannas bumba ar upeņu un apelsīna aromātu.",
+          "ru": "Морская соль и две ароматные полусферы с сочетанием чёрной смородины и апельсина."
+        },
+        "ingredients": "Соль (400 г): Maris Sal, Parfum, CI 16255, CI 42090, CI 14720, Sodium Sulfate. Бомбочка (130 г): Sodium Bicarbonate, Citric Acid, Lac Powder, Elaeis Guineensis Oil, Glucose, Pentasodium Triphosphate, Silica, Vitis Vinifera Seed Oil, Parfum, Benzyl Salicylate, Citronellol, Linalool, Citrus Aurantium Peel Oil, CI 15985, Sodium Sulfate.",
+        "brand": {
+          "@type": "Brand",
+          "name": "DIRIS"
+        },
+        "countryOfOrigin": "Latvia"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 21,
+      "item": {
+        "@type": "Product",
+        "name": "DIRIS SPA bath cocktail Tequila Sunrise, 530 г",
+        "url": "https://diris.lv/products/spa-cocktail-tequila-sunrise/",
+        "image": "https://diris.lv/assets/products/spa-cocktail-tequila-sunrise.webp",
+        "category": "SPA bath cocktail",
+        "size": "530 г",
+        "description": {
+          "en": "Sea bath salt and a 130 g bath bomb with grapefruit and orange fragrance.",
+          "lv": "Jūras vannas sāls un 130 g vannas bumba ar greipfrūta un apelsīna aromātu.",
+          "ru": "Морская соль и две ароматные полусферы с сочетанием грейпфрута и апельсина."
+        },
+        "ingredients": "Соль (400 г): Maris Sal, Parfum, Limonene, Citrus Aurantium Peel Oil, CI 15985, CI 16255, Sodium Sulfate. Бомбочка (130 г): Sodium Bicarbonate, Citric Acid, Lac Powder, Elaeis Guineensis Oil, Glucose, Pentasodium Triphosphate, Silica, Vitis Vinifera Seed Oil, Parfum, Benzyl Salicylate, Citronellol, Linalool, Citrus Aurantium Peel Oil, CI 15985, Sodium Sulfate.",
+        "brand": {
+          "@type": "Brand",
+          "name": "DIRIS"
+        },
+        "countryOfOrigin": "Latvia"
+      }
+    }
+  ]
+}

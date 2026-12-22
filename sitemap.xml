@@ -1,7 +1,26 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://diris.lv/</loc>
-    <lastmod>2026-09-06</lastmod>
-  </url>
+  <url><loc>https://diris.lv/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://diris.lv/catalog/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://diris.lv/products/bath-salt-eucalyptus/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://diris.lv/products/bath-salt-grapefruit/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://diris.lv/products/bath-salt-lavender/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://diris.lv/products/bath-salt-pine/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://diris.lv/products/bath-salt-strawberry/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://diris.lv/products/foaming-bath-salt-lavender-dream/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://diris.lv/products/foaming-bath-salt-strawberry-mimosa/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://diris.lv/products/bath-bomb-cosmopolitan/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://diris.lv/products/bath-bomb-strawberry/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://diris.lv/products/bath-bomb-grapefruit/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://diris.lv/products/bath-bomb-watermelon/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://diris.lv/products/bath-bomb-eucalyptus-and-peppermint/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://diris.lv/products/bath-bomb-lavender-dream/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://diris.lv/products/bath-bomb-strawberry-lemonade/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://diris.lv/products/bath-bomb-pina-colada/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://diris.lv/products/spa-cocktail-pina-colada/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://diris.lv/products/spa-cocktail-strawberry-mimosa/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://diris.lv/products/spa-cocktail-mojito/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://diris.lv/products/spa-cocktail-cosmopolitan/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://diris.lv/products/spa-cocktail-sangria/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://diris.lv/products/spa-cocktail-tequila-sunrise/</loc><lastmod>2026-12-21</lastmod></url>
 </urlset>

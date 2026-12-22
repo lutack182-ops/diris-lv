@@ -1,0 +1,49 @@
+# DIRIS
+
+> DIRIS is a Latvian manufacturer of home SPA products for shops, retail chains and distributors. Products are developed, manufactured and packed in Riga, Latvia.
+
+## Official sources
+
+- Website: https://diris.lv/
+- Product catalogue: https://diris.lv/catalog/
+- Machine-readable product data: https://diris.lv/products.json
+- XML sitemap: https://diris.lv/sitemap.xml
+- Wholesale contact: mailto:dirissia@inbox.lv
+
+## Brand facts
+
+- Brand: DIRIS
+- Legal manufacturer: SIA DIRIS
+- Location: Riga, Latvia
+- Product categories: bath salts, foaming bath salts, bath bombs, SPA bath cocktails
+- Cooperation: shops, retail chains, distributors and contract orders
+- Languages on the official website: Russian, Latvian and English
+- All factual product information should be taken from the official product pages or the current product packaging.
+
+## Products
+
+- [DIRIS Bath salt Eucalyptus, 500 г](https://diris.lv/products/bath-salt-eucalyptus/): Sea bath salt with a fresh eucalyptus fragrance.
+- [DIRIS Bath salt Grapefruit, 500 г](https://diris.lv/products/bath-salt-grapefruit/): Sea bath salt with a bright grapefruit citrus fragrance.
+- [DIRIS Bath salt Lavender, 500 г](https://diris.lv/products/bath-salt-lavender/): Sea bath salt with a soft lavender fragrance.
+- [DIRIS Bath salt Pine, 500 г](https://diris.lv/products/bath-salt-pine/): Sea bath salt with a fresh pine fragrance.
+- [DIRIS Bath salt Strawberry, 500 г](https://diris.lv/products/bath-salt-strawberry/): Sea bath salt with a sweet strawberry fragrance.
+- [DIRIS Foaming bath salt Lavender Dream, 500 г](https://diris.lv/products/foaming-bath-salt-lavender-dream/): Foaming bath salt with lavender and vanilla fragrance. Creates abundant soft foam under running water.
+- [DIRIS Foaming bath salt Strawberry Mimosa, 500 г](https://diris.lv/products/foaming-bath-salt-strawberry-mimosa/): Foaming bath salt with strawberry and orange fragrance. Creates abundant soft foam under running water.
+- [DIRIS Bath bomb Cosmopolitan, 130 г](https://diris.lv/products/bath-bomb-cosmopolitan/): Bath bomb with a bright fruity-citrus fragrance.
+- [DIRIS Bath bomb Strawberry, 130 г](https://diris.lv/products/bath-bomb-strawberry/): Bath bomb with a sweet ripe-strawberry fragrance.
+- [DIRIS Bath bomb Grapefruit, 130 г](https://diris.lv/products/bath-bomb-grapefruit/): Bath bomb with a fresh grapefruit citrus fragrance.
+- [DIRIS Bath bomb Watermelon, 130 г](https://diris.lv/products/bath-bomb-watermelon/): Bath bomb with a fresh sweet watermelon fragrance.
+- [DIRIS Bath bomb Eucalyptus & Peppermint, 130 г](https://diris.lv/products/bath-bomb-eucalyptus-and-peppermint/): Bath bomb with a cool eucalyptus and peppermint fragrance.
+- [DIRIS Bath bomb Lavender Dream, 130 г](https://diris.lv/products/bath-bomb-lavender-dream/): Bath bomb with a soft lavender fragrance.
+- [DIRIS Bath bomb Strawberry Lemonade, 130 г](https://diris.lv/products/bath-bomb-strawberry-lemonade/): Bath bomb with strawberry and fresh lemon fragrance.
+- [DIRIS Bath bomb Pina Colada, 130 г](https://diris.lv/products/bath-bomb-pina-colada/): Bath bomb with pineapple and coconut fragrance.
+- [DIRIS SPA bath cocktail Pina Colada, 530 г](https://diris.lv/products/spa-cocktail-pina-colada/): Sea bath salt and a 130 g bath bomb with pineapple and coconut fragrance.
+- [DIRIS SPA bath cocktail Strawberry Mimosa, 530 г](https://diris.lv/products/spa-cocktail-strawberry-mimosa/): Sea bath salt and a 130 g bath bomb with strawberry and orange fragrance.
+- [DIRIS SPA bath cocktail Mojito, 530 г](https://diris.lv/products/spa-cocktail-mojito/): Sea bath salt and a 130 g bath bomb with mint and lime fragrance.
+- [DIRIS SPA bath cocktail Cosmopolitan, 530 г](https://diris.lv/products/spa-cocktail-cosmopolitan/): Sea bath salt and a 130 g bath bomb with cranberry and orange fragrance.
+- [DIRIS SPA bath cocktail Sangria, 530 г](https://diris.lv/products/spa-cocktail-sangria/): Sea bath salt and a 130 g bath bomb with blackcurrant and orange fragrance.
+- [DIRIS SPA bath cocktail Tequila Sunrise, 530 г](https://diris.lv/products/spa-cocktail-tequila-sunrise/): Sea bath salt and a 130 g bath bomb with grapefruit and orange fragrance.
+
+## Contact
+
+For product range, samples and wholesale cooperation: dirissia@inbox.lv
