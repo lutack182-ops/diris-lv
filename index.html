@@ -438,6 +438,7 @@
 
   <nav aria-label="Полный каталог продукции" style="background:#17150f;color:#fffdf8;padding:18px max(20px,5vw);text-align:center"><a href="/catalog/" style="color:#e7a021;font-size:13px;font-weight:700;text-decoration:none">Product catalogue · Каталог продукции · Produktu katalogs ↗</a></nav>
 
+  <nav data-b2b-links aria-label="Для оптовых покупателей" style="background:#17150f;color:#fffdf8;padding:22px max(20px,5vw);text-align:center;border-top:1px solid #ffffff22"><p style="font-weight:700;margin:0 0 12px" data-b2b-heading>Для оптовых покупателей (EN)</p><div style="display:flex;flex-wrap:wrap;justify-content:center;gap:10px 22px"><a data-b2b-page="0" href="/bath-bomb-manufacturer/" style="color:#e7a021;font-size:14px;text-decoration:underline;text-underline-offset:3px">Производство бомбочек</a><a data-b2b-page="1" href="/bath-salts-manufacturer/" style="color:#e7a021;font-size:14px;text-decoration:underline;text-underline-offset:3px">Производство соли</a><a data-b2b-page="2" href="/spa-bath-cocktails-manufacturer/" style="color:#e7a021;font-size:14px;text-decoration:underline;text-underline-offset:3px">SPA-коктейли</a><a data-b2b-page="3" href="/private-label-bath-products/" style="color:#e7a021;font-size:14px;text-decoration:underline;text-underline-offset:3px">Контрактное производство</a><a data-b2b-page="4" href="/wholesale-bath-products/" style="color:#e7a021;font-size:14px;text-decoration:underline;text-underline-offset:3px">Оптовые поставки</a></div></nav>
   <footer class="footer"><span class="wordmark">DIRIS</span><span>Домашний SPA · Рига, Латвия</span><span>© 2026 DIRIS</span></footer>
 
   <div class="modal" id="product-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
@@ -670,6 +671,14 @@
           catalogueLink.setAttribute('data-full-catalogue','');
           catalogueLink.setAttribute('aria-label',catalogueLabels[language]);
           catalogueLink.querySelector('a').textContent=catalogueLabels[language]+' ↗';
+        }
+        var b2bNav=document.querySelector('[data-b2b-links]');
+        if(b2bNav){
+          var b2bTitles={ru:'Для оптовых покупателей (EN)',lv:'Vairumtirdzniecības pircējiem (EN)',en:'For wholesale buyers'};
+          var b2bLabels={"ru": ["Производство бомбочек", "Производство соли", "SPA-коктейли", "Контрактное производство", "Оптовые поставки"], "lv": ["Vannas bumbu ražošana", "Vannas sāļu ražošana", "SPA vannas kokteiļi", "Ražošana ar privāto preču zīmi", "Vairumtirdzniecība"], "en": ["Bath bombs", "Bath salts", "SPA bath cocktails", "Private label", "Wholesale supply"]};
+          b2bNav.setAttribute('aria-label',b2bTitles[language]);
+          b2bNav.querySelector('[data-b2b-heading]').textContent=b2bTitles[language];
+          b2bNav.querySelectorAll('[data-b2b-page]').forEach(function(link){link.textContent=b2bLabels[language][Number(link.getAttribute('data-b2b-page'))];});
         }
         setText('.footer span:nth-child(2)',copy.footerLocation);
         setText('.modal-format span:first-child',copy.formatLabel);
