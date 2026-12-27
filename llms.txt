@@ -17,7 +17,7 @@
 - Location: Riga, Latvia
 - Product categories: bath salts, foaming bath salts, bath bombs, SPA bath cocktails
 - Cooperation: shops, retail chains, distributors and contract orders
-- Languages on the official website: Russian, Latvian and English
+- Languages on the official website: Russian, Latvian, English, German and Polish
 - All factual product information should be taken from the official product pages or the current product packaging.
 
 ## Wholesale and manufacturing
@@ -40,6 +40,27 @@
 - [Vannas kosmētikas līgumražošana Eiropā](https://diris.lv/lv/private-label-bath-products/) (lv)
 - [Косметика для ванны оптом для сетей и дистрибьюторов](https://diris.lv/ru/wholesale-bath-products/) (ru)
 - [Vannas kosmētikas vairumtirdzniecība veikaliem un izplatītājiem](https://diris.lv/lv/wholesale-bath-products/) (lv)
+
+## German and Polish B2B pages
+
+- [Hersteller von Badebomben in Europa](https://diris.lv/de/bath-bomb-manufacturer/) (de)
+- [Producent kul do kąpieli w Europie](https://diris.lv/pl/bath-bomb-manufacturer/) (pl)
+- [Hersteller von Badesalz für den Großhandel](https://diris.lv/de/bath-salts-manufacturer/) (de)
+- [Producent soli do kąpieli – sprzedaż hurtowa](https://diris.lv/pl/bath-salts-manufacturer/) (pl)
+- [Hersteller von SPA-Badecocktails](https://diris.lv/de/spa-bath-cocktails-manufacturer/) (de)
+- [Producent koktajli SPA do kąpieli](https://diris.lv/pl/spa-bath-cocktails-manufacturer/) (pl)
+- [Private Label und Lohnherstellung von Badeprodukten in Europa](https://diris.lv/de/private-label-bath-products/) (de)
+- [Produkcja kontraktowa kosmetyków do kąpieli i private label w Europie](https://diris.lv/pl/private-label-bath-products/) (pl)
+- [Badekosmetik im Großhandel für Händler und Vertriebspartner](https://diris.lv/de/wholesale-bath-products/) (de)
+- [Kosmetyki do kąpieli hurtowo dla sklepów i dystrybutorów](https://diris.lv/pl/wholesale-bath-products/) (pl)
+
+## Localized home pages and catalogues
+
+- [DIRIS — home SPA](https://diris.lv/en/) · [Product catalogue](https://diris.lv/catalog/) (en)
+- [DIRIS — mājas SPA](https://diris.lv/lv/) · [Produktu katalogs](https://diris.lv/lv/catalog/) (lv)
+- [DIRIS — домашний SPA](https://diris.lv/) · [Каталог продукции](https://diris.lv/ru/catalog/) (ru)
+- [DIRIS – Badekosmetik direkt vom Hersteller](https://diris.lv/de/) · [Produktkatalog](https://diris.lv/de/catalog/) (de)
+- [DIRIS – kosmetyki do kąpieli od producenta](https://diris.lv/pl/) · [Katalog produktów](https://diris.lv/pl/catalog/) (pl)
 
 ## Products
 
