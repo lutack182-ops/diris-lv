@@ -7,6 +7,8 @@
     en: ['Contact DIRIS','Company (optional)','Your email','Subject','Message','Send enquiry','Copy email','Copy enquiry','Open Gmail','Open Outlook','Close','Your enquiry will be sent to DIRIS via FormSubmit. The service retains submissions for up to 30 days. Do not include confidential information.','DIRIS wholesale enquiry','Copied','Could not copy. Please select the text manually.']
   };
   const currentLanguage = () => {
+    const fixed = document.documentElement.dataset.contactLanguage;
+    if (fixed && translations[fixed]) return translations[fixed];
     let lang = document.documentElement.lang;
     if (location.pathname !== '/') {
       try { lang = localStorage.getItem('diris-language') || lang; } catch (_) {}
